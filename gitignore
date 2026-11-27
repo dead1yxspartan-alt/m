@@ -1,0 +1,44 @@
+# CMake build output (includes the downloaded JUCE in build/_deps)
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Packaged downloads from the GitHub workflow
+dist/
+*.zip
+
+# Local JUCE checkout if you use -DJUCE_DIR inside the project
+JUCE/
+
+# Test binaries built by hand
+roomtest
+roomtest.exe
+SimulatedRoomTest
+SimulatedRoomTest.exe
+
+# Compiled plugins
+*.vst3/
+*.component/
+*.app/
+
+# IDEs and editors
+.vs/
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.user
+*.suo
+*.swp
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
